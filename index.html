@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenida - Sorteo U</title>
+    <style>
+        /* Estilos simplificados para el ejemplo */
+        body { font-family: 'Segoe UI', sans-serif; background-color: #f7f9ec; margin: 0; padding: 50px 0; text-align: center; }
+        .carrusel-contenedor { width: 100%; overflow: hidden; position: relative; padding: 20px 0; }
+        .carrusel-pista { display: flex; width: max-content; animation: scrollInfinito 20s linear infinite; }
+        .tarjeta { width: 160px; height: 160px; margin: 0 15px; background: #25ec0b; border-radius: 35px; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; }
+        @keyframes scrollInfinito { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+        .texto-inferior { margin-top: 40px; }
+    </style>
+</head>
+<body>
+    <h1>¡Felicidades, entraste al sorteo de la U!</h1>
+    <div class="carrusel-contenedor">
+        <div class="carrusel-pista">
+            <div class="tarjeta">XBOX</div>
+            <div class="tarjeta">LAPTOP</div>
+            <div class="tarjeta">EFECTIVO</div>
+            <div class="tarjeta">IPHONE</div>
+            <!-- Duplicados para el efecto infinito -->
+            <div class="tarjeta">XBOX</div>
+            <div class="tarjeta">LAPTOP</div>
+            <div class="tarjeta">EFECTIVO</div>
+            <div class="tarjeta">IPHONE</div>
+        </div>
+    </div>
+    <div class="texto-inferior">
+        <h2>Bienvenido a la plataforma de premios</h2>
+        <p>¡Despliegue Automático Funcionando!</p>
+    </div>
+</body>
+</html>
